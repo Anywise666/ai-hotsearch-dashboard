@@ -58,18 +58,38 @@ html = html[:hw_start] + new_hw + html[hw_end:]
 old_fetch = '''  function fetchJson(path){
     return fetch(BASE + path, {cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
   }'''
-new_fetch = '''  function fetchJson(path){
+new_fetch = '''  // 带超时的 JSON 请求：移动端网络下 fetch 可能永久挂起（既不返回也不报错），
+  // 用 AbortController + 定时器强制在 ms 毫秒内 settle，失败后由 fetchRetry 再试一次。
+  function fetchTimeout(url, ms){
+    return new Promise(function(resolve, reject){
+      var done=false;
+      var ctl=(typeof AbortController!=='undefined')?new AbortController():null;
+      var timer=setTimeout(function(){ if(!done){ done=true; try{ if(ctl) ctl.abort(); }catch(e){} reject(new Error('timeout')); } }, ms||12000);
+      var opt={cache:"no-store"}; if(ctl) opt.signal=ctl.signal;
+      fetch(url, opt).then(function(r){
+        if(done) return;
+        done=true; clearTimeout(timer);
+        if(!r.ok){ reject(new Error('http '+r.status)); return; }
+        r.json().then(resolve, reject);
+      }).catch(function(e){ if(!done){ done=true; clearTimeout(timer); reject(e); } });
+    });
+  }
+  function fetchRetry(url){
+    return fetchTimeout(url, 12000).catch(function(){ return fetchTimeout(url, 18000); })
+      .catch(function(){ return null; });
+  }
+  function fetchJson(path){
     if(SITE_CFG.dataMode === 'local'){
       if(path.indexOf('/dailies?')===0)
-        return fetch('data/index.json',{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+        return fetchRetry('data/index.json');
       var m = path.match(/\\/dailies\\/(\\d{4}-\\d{2}-\\d{2})/);
       if(m)
-        return fetch('data/'+m[1]+'.json',{cache:"no-store"}).then(function(r){return r.ok?r.json().then(function(j){return {report:j};}):null;}).catch(function(){return null;});
+        return fetchRetry('data/'+m[1]+'.json').then(function(j){ return j?{report:j}:null; });
       if(path.indexOf('/search-index')===0)
-        return fetch('data/search-index.json',{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+        return fetchRetry('data/search-index.json');
       return Promise.resolve(null);
     }
-    return fetch(BASE + path, {cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+    return fetchRetry(BASE + path);
   }'''
 assert old_fetch in html, "fetchJson 未匹配"
 html = html.replace(old_fetch, new_fetch)
