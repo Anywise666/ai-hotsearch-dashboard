@@ -1,0 +1,3288 @@
+{
+  "date": "2026-12-23",
+  "windowStart": "2026-12-23T00:00:00+08:00",
+  "windowEnd": "2026-12-23T23:59:59+08:00",
+  "generatedAt": "2026-12-23T03:14:33+08:00",
+  "tuning": {
+    "weights": {
+      "topic": 2,
+      "cross": 3,
+      "auth": 1.5,
+      "neg": 3,
+      "hot_cap": 3.0,
+      "hot_scale": 1000000
+    },
+    "thresholds": {
+      "min_score": 4,
+      "max_neg": 2
+    },
+    "quota": {
+      "tech": 8,
+      "finance": 8,
+      "society": 9,
+      "world": 8,
+      "science": 7
+    },
+    "lead_weights": {
+      "auth": 2,
+      "cross": 1.5
+    }
+  },
+  "pool": [
+    {
+      "title": "一组数据感受中国经济稳健前行的底气",
+      "desc": "本周，多领域发布最新数据，快递业务规模持续走高、能源保供底气足，“增长”“新高”成关键词。一组数据，感受中国经济稳健前行的底气与信心。",
+      "link": "https://www.toutiao.com/article/7721124493091013174",
+      "platform_names": [
+        "百度",
+        "今日头条"
+      ],
+      "maxhot": 11774687.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 11.0
+    },
+    {
+      "title": "考研数学",
+      "desc": "12月20日上午，2027年全国硕士研究生招生考试数学科目开考。考研吧考后热帖发起“难度咋样”投票，考生意见不一：有人喊“难”，有人选“不难”，数学难度引发热议。",
+      "link": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度",
+        "微博"
+      ],
+      "maxhot": 7712555.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 10.777
+    },
+    {
+      "title": "如何评价北京大学数学教授不得已用 AI 加快论文进度，引用西游记感叹论文「不完美」？",
+      "desc": "大概意思这个猜想，可能是作者最有感情的一个问题，想送别老朋友一样，最后再用纯手工做出来，但是因为被民科用ai抽到了挂在网上（两个月抽了300篇），所以不得已用ai加快了进度，导致本来想完美结尾的文章有了残缺。 所以他最后用西游记里经书不全的典故安慰自己，天地本不全，经文残缺也应不全之理，非人力所能为也。正好这个猜想简写叫做DAO。Perhaps the true DAO, too, is a little imperfect AI时代的浪潮可能无法阻挡，但是没想到最后是这样遗憾的结局 ​https://arxiv.org/abs/2612.28537",
+      "link": "https://www.zhihu.com/question/2117401245040366412",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1880000.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 3,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 10.371
+    },
+    {
+      "title": "台舆论称特朗普提中国台湾并非口误",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720812050401771563",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 9640298.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 10.0
+    },
+    {
+      "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+      "desc": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 美国总统 特朗普：我们几乎不生产芯片，芯片是在中国生产的，我一直在关注大家关于芯片和保护措施的讨论，却没有人提到这一点。大家都以为，“哦，芯片是我们生产的”。但事实并非如此。芯片是在大家一直讨论的那个国家生产的，准确地说，是在中国台湾生产的，就是在中国生产的。有人说要保护芯片产业，但什么都不容易，我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。要记住，芯片是在台湾生产的，是在中国生产的。 （来源：央视新闻）特朗普：不把芯片卖给生产它的地方很荒唐",
+      "link": "https://www.zhihu.com/question/2117742550350160135",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 16870000.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 10.0
+    },
+    {
+      "title": "特朗普明确表示台湾是中国的一部分",
+      "desc": "当地时间12月18日，特朗普在谈及半导体出口管制时明确表示，芯片在台湾生产就是在中国生产，强调台湾是中国的一部分。学者指出，此表态是对美国对华政治承诺的回归，将成为认定美国对台政策的重要依据。",
+      "link": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E7%A1%AE%E8%A1%A8%E7%A4%BA%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7521756.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 9.743
+    },
+    {
+      "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721143847644267058",
+      "platform_names": [
+        "今日头条",
+        "微博"
+      ],
+      "maxhot": 10654177.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 9.0
+    },
+    {
+      "title": "广东室友第一次见到大雪不愿进屋",
+      "desc": "广东室友‌初见‌大雪‌时极度兴奋，‌站在门口不愿进屋‌并用手扫雪，虽‌冻得想哭‌仍乐在其中，其真实反应引发网友对南北方差异的共鸣。",
+      "link": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度",
+        "今日头条"
+      ],
+      "maxhot": 7809517.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 8.795
+    },
+    {
+      "title": "“长葛市要划给郑州”系谣言",
+      "desc": "近日，有网民举报某平台账号发布信息称“临颍县五年内划为许昌市颍川新区”“长葛市规划为郑州市航空港区”，经核实，相关内容均为谣言，属于旧闻炒作、博取流量的不实信息 。",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E9%95%BF%E8%91%9B%E5%B8%82%E8%A6%81%E5%88%92%E7%BB%99%E9%83%91%E5%B7%9E%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度",
+        "今日头条"
+      ],
+      "maxhot": 6852280.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 8.618
+    },
+    {
+      "title": "刘德华14岁女儿现身演唱会",
+      "desc": "近日，刘德华举办演唱会，妻子朱丽蒨与14岁女儿刘向蕙现身台下聆听。现场刘德华不仅分享隐婚经过，还播放女儿语音调侃。台下的刘向蕙一头长卷发，气质优雅少女感满满，长相酷似母亲。",
+      "link": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E7%8E%B0%E8%BA%AB%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度",
+        "今日头条"
+      ],
+      "maxhot": 6755937.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 8.599
+    },
+    {
+      "title": "胖东来许昌生活广场店延迟关闭",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721188693839102474",
+      "platform_names": [
+        "今日头条",
+        "微博"
+      ],
+      "maxhot": 6462085.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 8.542
+    },
+    {
+      "title": "蔚来车主家宴现过期一年饮料",
+      "desc": "近日，2026蔚来全球车友家宴被曝桌上惊现过期一年的承德露露饮料，李斌等高管均到场。对此，蔚来武汉用户体验官夏敏发布通知致歉，提醒车主先不要饮用，若已饮用且不适将安排就医。",
+      "link": "https://www.baidu.com/s?wd=%E8%94%9A%E6%9D%A5%E8%BD%A6%E4%B8%BB%E5%AE%B6%E5%AE%B4%E7%8E%B0%E8%BF%87%E6%9C%9F%E4%B8%80%E5%B9%B4%E9%A5%AE%E6%96%99&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度",
+        "今日头条"
+      ],
+      "maxhot": 6281464.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 2,
+      "score": 8.506
+    },
+    {
+      "title": "如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？",
+      "desc": "此模型加密思维链、闭源且需要申请才能使用，使用者需1000万注册资本企业与10万元保证金。",
+      "link": "https://www.zhihu.com/question/2117443676691550726",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1600000.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 8.265
+    },
+    {
+      "title": "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？",
+      "desc": "北京时间 2026 年 12 月 20 日（仓库标注日期 12 月 19 日），OpenAI 官方数学仓库（https://github.com/openai/math/blob/main/history.md）更新了 Family 386，宣称解决了千禧年大奖难题表述版本下的 Birch and Swinnerton-Dyer（BSD）猜想，并同步放出了论文预印本与 Lean 形式化证明。 这是继 12 月 12 日该仓库发布拓展黎曼猜想（涵盖千禧年难题「黎曼猜想」）的 Lean 证明之后，短短一周内宣称攻克的第二个千禧年大奖难题。",
+      "link": "https://www.zhihu.com/question/2117915342391473253",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 17190000.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 8.0
+    },
+    {
+      "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+      "desc": "参考消息援引新加坡《联合早报》网站12月19日援引日本共同社报道，日本关西经济界代表团明起访问北京。 据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于12月20日至22日访问北京。 报道称，在中日关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口。 报道说，访华团规模约80人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。 松本正义15日受访时说：“中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。” 据报道，日本关西经济界在历史上与中国联系深厚。自1971年中日邦交正常化之前起，已累计8次派遣访华团。 报道称，日本首相高市早苗去年11月发表“台湾有事”相关言论后，中日关系跌入低谷。“日本代表团明起访华”",
+      "link": "https://www.zhihu.com/question/2117654940298638639",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 950000.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.975
+    },
+    {
+      "title": "7000亿ETF托底 A股为啥还不涨",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721200761207524918",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 874548.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.935
+    },
+    {
+      "title": "河南爱发钱老板称退休后把企业分员工",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721187332020437513",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 7892809.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.809
+    },
+    {
+      "title": "高市早苗满面笑容持特朗普签名照",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720852926318772274",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 530440.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.728
+    },
+    {
+      "title": "52岁钟汉良现身广州马拉松",
+      "desc": "12月20日，2026广州马拉松鸣枪。52岁的中国香港演员钟汉良以 “逐马计划星推官” 身份，与妹妹钟秀萍一同参赛，这是他继上海、悉尼马拉松之后的第三场全马。",
+      "link": "https://www.baidu.com/s?wd=52%E5%B2%81%E9%92%9F%E6%B1%89%E8%89%AF%E7%8E%B0%E8%BA%AB%E5%B9%BF%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7233335.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.689
+    },
+    {
+      "title": "白岩松谈疑似病猪肉流向市场",
+      "desc": "近日，有媒体曝光黑龙江哈尔滨一些猪贩子低价收购濒死病猪，打上“假耳标”，流入当地生猪定点屠宰企业加工后，销往多地。央视主持人白岩松对此点评：对相关人的严肃惩处是必然的，但在此之前，查清疑似病猪肉的去向，尽最大努力封存扣留，提升大家的安全感是首要的事。",
+      "link": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E7%96%91%E4%BC%BC%E7%97%85%E7%8C%AA%E8%82%89%E6%B5%81%E5%90%91%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7039539.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.653
+    },
+    {
+      "title": "“特朗普并非是口误”",
+      "desc": "当地时间12月18日，美国总统特朗普谈及芯片时多次强调，“准确地说，芯片是在中国台湾生产的”。台湾时事评论员认为特朗普并非口误，而是已接受大陆对台立场。",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6567634.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.563
+    },
+    {
+      "title": "特朗普称中国台湾让台当局气急败坏",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 289621.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.538
+    },
+    {
+      "title": "世界冠军走进东南大学对战AI机器人",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720986306717680179",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 263408.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.513
+    },
+    {
+      "title": "特朗普直接表态台湾属于中国",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B4%E6%8E%A5%E8%A1%A8%E6%80%81%E5%8F%B0%E6%B9%BE%E5%B1%9E%E4%BA%8E%E4%B8%AD%E5%9B%BD",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 238097.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.488
+    },
+    {
+      "title": "明年将适当提高城乡居民基础养老金",
+      "desc": "12月20日，第18届中国经济年会在北京举办。中央财办副主任韩文秀表示，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。",
+      "link": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%9F%8E%E4%B9%A1%E5%B1%85%E6%B0%91%E5%9F%BA%E7%A1%80%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5607249.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.368
+    },
+    {
+      "title": "为什么有些食品不再标生产日期",
+      "desc": "2025年3月发布的食品标签新标准解读显示，预包装食品标签将迎5大变化。保质期6个月及以上的食品可仅标保质期到期日，不再标生产日期。此外，包装禁用“零添加”等字眼；营养成分表强制标示新增糖和饱和脂肪；细化8类过敏原标示；鼓励数字标签实现“可听可播”。",
+      "link": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E9%A3%9F%E5%93%81%E4%B8%8D%E5%86%8D%E6%A0%87%E7%94%9F%E4%BA%A7%E6%97%A5%E6%9C%9F&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5411609.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.326
+    },
+    {
+      "title": "楼下配电室嗡嗡响 业主生活被困扰7年",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=%E6%A5%BC%E4%B8%8B%E9%85%8D%E7%94%B5%E5%AE%A4%E5%97%A1%E5%97%A1%E5%93%8D+%E4%B8%9A%E4%B8%BB%E7%94%9F%E6%B4%BB%E8%A2%AB%E5%9B%B0%E6%89%B07%E5%B9%B4&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4447542.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.109
+    },
+    {
+      "title": "郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？",
+      "desc": "一条恶意差评只要3元，但当成百上千条差评被有组织地砸向同一家店，4个月就足以让一家投入60万元的店铺关门。商家反馈，大规模的恶意差评会对店铺带来毁灭性影响。 图片来源：视觉中国（图文无关） 近期，外卖恶意差评黑灰产受到关注。恶意差评正以极低成本、极高杀伤力精准打击商家。另一方面，执法部门和外卖平台正在加强对差评黑灰产的打击和治理。 今年6月，郑州烧烤店主宋先生开设了外卖为主的烧烤店。他对第一财经记者表示，当时夏季正值烧烤旺季，店铺开业第二周即达到日均200单、日营业额超1万元。 但这一情况并未持续。从开业第三周起，上述店铺开始收到大量恶意差评。宋先生表示，这类恶意差评的特征为电话空号、餐品送达后无人领取却直接给出差评，且评论内容缺乏真实情绪，不像正常顾客反馈。 另一方面，宋先生表示，此类差评主要针对“食品安全”维度，该维度在平台的评分体系中占比20%，属于最重要的维度之一，“一条严重的食安差评即可将新店整体评分拉低至4.3分，两三条就能导致店铺评分崩盘。” 在店铺开展经营约半个月至闭店前的两三个月内，店铺累计收到近1000条此类有预谋的差评，日均5条，店铺评分从4.8分跌至4.3分。宋先生通过连锁品牌渠道向平台反馈后，平台人工删除了部分恶意差评导致的食安扣分记录。尽管评分恢复，但订单量并未回升。宋先生表示，原因主要在于用户看到店铺的历史差评会产生负面固有印象因此流失。店铺8月中旬起订单量急剧下降直至几乎为零，宋先生最终在2026年9月选择关店。 面对大规模恶意差评，宋先生选择报警。后续警方查实攻击来源为另一连锁烧烤品牌。该品牌在各类社交群中派单，接单者根据要求刷差评并且按单结算。 宋先生表示，烧烤外卖行业竞争激烈，部分品牌惯用恶意刷单手段打击对手。据他了解，洛阳、南京、佛山、长沙等地的同行也遭受同一品牌的类似攻击。同时，此类新型网络犯罪隐蔽性强，维权难度高于传统纠纷。目前，宋先生重新开了一家店，主做海鲜品类。 https://mp.weixin.qq.com/s?__biz=MjM5MzkwODc5MQ==&mid=2651296249&idx=3&sn=cc6f31feb3fe6394f92d338edb71cc11&chksm=bca7f41cea35f10760cc4504a7918edaa06d959814be33979522fd42c083258fdbbecce42cdb&3rd=MjM5NzM2NjUzNg==&scene=8#rd",
+      "link": "https://www.zhihu.com/question/2117644265862067478",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 4190000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 7.047
+    },
+    {
+      "title": "日本再开历史倒车",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%86%8D%E5%BC%80%E5%8E%86%E5%8F%B2%E5%80%92%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3720087.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.929
+    },
+    {
+      "title": "OpenAI称又攻克一道千禧年大奖难题",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=OpenAI%E7%A7%B0%E5%8F%88%E6%94%BB%E5%85%8B%E4%B8%80%E9%81%93%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%A4%A7%E5%A5%96%E9%9A%BE%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3492124.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.869
+    },
+    {
+      "title": "多数985高校已出现本研倒挂现象",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720818658071364147",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 2627287.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.621
+    },
+    {
+      "title": "如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？",
+      "desc": "12月12日上午，甘肃省博物馆发布消息，镇馆之宝铜奔马，即“马踏飞燕”，将赴国家博物馆“出差”。铜奔马此次“出差”预计2027年5月1日回来。 资料显示，铜奔马，又名“马踏飞燕”“马超龙雀”等，为东汉青铜器，国宝级文物，1969年10月出土于甘肃省武威市雷台汉墓，现藏于甘肃省博物馆，为甘肃省博物馆镇馆之宝。 铜奔马高34.5厘米，长45厘米，宽13.1厘米，重7.3千克，造型矫健精美，作昂首嘶鸣，疾足奔驰状，显示了一种勇往直前的豪情壮志，是中华民族伟大气质的象征。",
+      "link": "https://www.zhihu.com/question/2115152161889961040",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 2360000.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.536
+    },
+    {
+      "title": "单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？",
+      "desc": "三局比分4-21 21-13 23-21 不吃转身、不吃追身、抽挡飞快、边线判断精准，重杀才被破防… 羽毛球机器人的水平如何？目前最大的缺陷在哪里？是否还有必要做人形？应用前景如何？",
+      "link": "https://www.zhihu.com/question/2117679550024962244",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1840000.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.356
+    },
+    {
+      "title": "为什么学校只教going to，而口语中从来都是gonna？",
+      "desc": "我们有多少东西是为了学而学，却从来不是为了用而学。",
+      "link": "https://www.zhihu.com/question/1983091813662340630",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1730000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.315
+    },
+    {
+      "title": "挣2.7亿发1.8亿老板：我来了就发钱",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720469671031455787",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 14381635.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.0
+    },
+    {
+      "title": "白岩松：首要是查清疑似病猪肉去向",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721200500615433766",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 13013042.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 6.0
+    },
+    {
+      "title": "以爆发大规模示威 内塔尼亚胡喊话",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721221087916199443",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 8722902.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.953
+    },
+    {
+      "title": "男子被录用后辞掉 23 万年薪工作，入职时被新公司拉黑，法院判赔 8.9 万余元，这赔偿能弥补损失吗？",
+      "desc": "求职者收到录用通知书后辞去原工作、跨城租房准备入职，却因对劳动合同条款提出异议，被用人单位单方撤回录用并拉黑——这样的“录用反悔”是否只需一句“抱歉”就能了事？近日，四川天府新区法院审结一起缔约过失责任纠纷案，明确用人单位发出录用通知后无正当理由撤回，违背诚信原则，须赔偿劳动者信赖利益损失。 2025年11月，修某某在北京某公司工作，年收入合计23万余元，收入稳定可观。2026年2月，修某某接受上海某公司成都分公司面试邀约。同月，该公司向修某某发送《录用通知书》，载明岗位为培训主管，税前月薪17000元，入职时间2026年3月。 为准备入职，修某某辞去原稳定工作，托运生活物资，并重新签订租房合同，支付租金和押金。然而在签订劳动合同时，修某某对两项条款提出异议：一是“试用期间被证明不符合录用条件的，甲方可随时解除劳动合同且无需支付经济补偿金”；二是“客观情况发生重大变化时，甲方有权通知乙方待岗，待岗期间按最低工资标准发放工资”。公司工作人员回复“没有权限修改，如果放弃入职可帮忙取消”，修某某明确表示“并未放弃入职，是不认可合同条款”。随后，公司单方撤回录用信息，并将修某某微信拉黑。 修某某失业后大量投递简历，至今未找到与原工资收入相匹配的工作，社保公积金自2026年2月起断缴。修某某遂将上海某成都分公司及其总公司诉至法院，要求赔偿信赖利益损失及交通费、搬家费、租房损失等共计8.9万余元。 法院经审理认为，根据民法典第七条诚信原则及第五百条缔约过失责任的规定，被告上海某公司成都分公司向修某某发送《录用通知书》后，无正当理由拒绝其入职；修某某已对合同条款提出异议并明确表示未放弃入职，公司却单方撤回录用、拉黑修某某，其行为有违诚信原则，有悖社会主义核心价值观，构成缔约过失，损害了修某某的合法权益。 法院指出，修某某在应聘前有稳定工作和可观收入，因信赖录用而辞去原工作，失去每月可观工资收入；被拒绝入职后投递大量简历，均未找到与离职前工资收入相当的工作，面临失业、租房、社保公积金无保障等经济压力，陷入经济困难和生活窘境，均系公司失信行为所致。“任何人因其失信行为致他人蒙受经济损失的，均应当赔偿其所失之利益，此乃矫正正义之意旨所在。” 结合修某某失业的原因、时间，失业前工资收入，公司承诺工资，重新找到匹配工作的现实困难，以及因工作增加的交通、运输、住宿成本、公积金社保断缴等多种因素，法院认为修某某主张赔偿8.9万余元经济损失，既有法律依据，又合事理、情理，依法应予支持。遂判决上海某公司成都分公司与上海某公司于判决生效之日起十日内向修某某支付赔偿款共计8.9万余元。 缔约过失责任是民法典第五百条确立的重要制度，指当事人在订立合同过程中违背诚信原则，给对方造成损失的，应当承担赔偿责任。录用通知书虽非正式劳动合同，但用人单位发出录用通知、劳动者基于信赖辞去原工作并支出费用后，用人单位无正当理由撤回录用，即构成缔约过失，须赔偿劳动者因此遭受的信赖利益损失。 本案赔偿范围涵盖：失业损失（因信赖录用辞去原工作失去的工资收入）、求职困难损失（重新寻找匹配工作的现实困难）、直接经济支出（异地入职产生的交通费、搬家费、租房损失）、社保公积金损失（因失业导致的断缴）。 法官提醒，录用通知书一经发出并经劳动者确认，即对用人单位产生约束力。如需撤回，必须有正当理由并与劳动者协商一致，切勿“一发了之、一撤了之”，否则将面临缔约过失赔偿风险。 劳动者收到录用通知后，注意保留录用通知书、微信沟通记录、离职证明、交通住宿票据、租房合同及付款凭证等证据。如遇用人单位无正当理由撤回录用，可依法主张信赖利益损失赔偿。",
+      "link": "https://www.zhihu.com/question/2116222293143720796",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 830000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.911
+    },
+    {
+      "title": "读文献、写论文时，有什么好用的软件或网站推荐？",
+      "desc": "",
+      "link": "https://www.zhihu.com/question/372824780",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 670000.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.819
+    },
+    {
+      "title": "罗素兄弟直言《复联 5》不是打安全牌的电影，上映前已清楚哪里会有争议，并深思熟虑过，怎样看待这一表态？",
+      "desc": "对于《复仇者联盟5》的观众反馈，导演罗素兄弟在上映前表示：他们心里清楚片中什么地方会有争议，这都是预先安排好的，已经深思熟虑过。也称这部收到的反馈不会改变以后的电影，《复联6》里已有安排。 乔·罗素表示：“我们一直会倾听反馈，这当然是很重要的一部分。但你绝不会因为反馈而做出决定，一般来说，这是很糟糕的策略。因为反馈是多种多样的，针对这些电影，人们想要的东西各不相同。…说到底，我们拍电影能依据的就是我们自己的品味和想看的东西，然后希望其他人也能欣然同行。” “我认为，我们大概能预测到对电影的多数内容他们会作何反应。我们清楚哪里会有争议，那些都是预先安排好的，我们深思熟虑过。这两部电影是姐妹篇，所以《复联6》的很多东西我们已经决定好了。” 罗素兄弟也发ins分享了对影迷说的话(同样是乔·罗素在影院中对观众所说)： “《复联5》不是一部打安全牌的电影，我和我的兄弟回归不是为了求稳。这也不是你们今晚来到这里的原因——你们同样不想要稳妥，全球各地坐在影院里的观众亦是如此。‘稳妥’是无法让人惦记数日、数周乃至数年的。 2018年，我们让半个宇宙化作尘埃。许多愤怒的人指责我们毁了复仇者联盟。一年后，你们以独一无二的热情走进了影院，并迎来了那个故事极具戏剧性的结局。 这部电影提出了一个极其艰难的问题：为了所爱的人，你愿意作出怎样的牺牲？这个问题的答案将在三周后开机，它的名字叫作《复仇者联盟6：秘密战争》。 所以…请收好手机，不要剧透。建立你自己的观点。去愤怒，去争论，像主人翁一样。 因为这部作品正是为你们而做…为粉丝而做。 请尽情享受这部电影，我和我的兄弟向大家致以深深的爱。”",
+      "link": "https://www.zhihu.com/question/2117579452280595716",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 580000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.762
+    },
+    {
+      "title": "冬天穿袜子睡觉好处让人意想不到",
+      "desc": "中医认为，脚为 “精气之根”。冬季穿袜入睡，可减少寒邪侵袭、促进血液循环，并有助于改善睡眠、调养脏腑。手脚冰凉、睡眠浅等四类人群适宜尝试；但脚汗多、下肢水肿等五类人群不宜，否则可能加重病情，或影响下肢血液循环。",
+      "link": "https://www.baidu.com/s?wd=%E5%86%AC%E5%A4%A9%E7%A9%BF%E8%A2%9C%E5%AD%90%E7%9D%A1%E8%A7%89%E5%A5%BD%E5%A4%84%E8%AE%A9%E4%BA%BA%E6%84%8F%E6%83%B3%E4%B8%8D%E5%88%B0&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7428995.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.726
+    },
+    {
+      "title": "美的已经不是原来的美的了",
+      "desc": "12月15日，美的集团股价创历史新高，总市值站上7000亿元。2021年初，美的市值曾首次跨过7000亿。美的已经不是原来的美的了。过去六年，美的凭借发力海外自有品牌及B端楼宇科技进入高回报周期。尽管盈利与股东回报大幅提升，资本市场定价仍显滞后，重新定价或未结束。",
+      "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7331453.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.708
+    },
+    {
+      "title": "法院瞒着当事人到村委会宣读道歉",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720509053990437426",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 7141708.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.672
+    },
+    {
+      "title": "傅园慧又火了",
+      "desc": "日前，傅园慧在北京体育大学博士生课堂上做汇报的视频走红，她在讲台演示蝶泳动作被网友夸赞有教师天赋。此前，她曾因2016年里约奥运会“洪荒之力”爆红，后转型成为浙江大学体育老师。2026年6月，北京体育大学公布博士研究生拟录取名单，傅园慧在列，报读运动训练与竞赛方向。",
+      "link": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 7141389.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.672
+    },
+    {
+      "title": "乒乓球全锦赛江苏女一队夺团体冠军",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720916473062883890",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 434287.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.659
+    },
+    {
+      "title": "沈阳保洁大叔深眼窝遗传母亲",
+      "desc": "近日，沈阳保洁大叔陈景福‌回应‌深眼窝遗传自山东籍母亲‌，澄清无混血血统。他解释眉眼深邃源于母亲，父亲为东北人，且日常仅用香皂洗脸，从不刻意护肤。‌‌",
+      "link": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E6%B7%B1%E7%9C%BC%E7%AA%9D%E9%81%97%E4%BC%A0%E6%AF%8D%E4%BA%B2&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6947643.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.636
+    },
+    {
+      "title": "宫百万案反转基辅警方刑事立案",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E6%A1%88%E5%8F%8D%E8%BD%AC%E5%9F%BA%E8%BE%85%E8%AD%A6%E6%96%B9%E5%88%91%E4%BA%8B%E7%AB%8B%E6%A1%88",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 389441.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.624
+    },
+    {
+      "title": "檀健次演唱会下沉市场口碑",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E6%BC%94%E5%94%B1%E4%BC%9A%E4%B8%8B%E6%B2%89%E5%B8%82%E5%9C%BA%E5%8F%A3%E7%A2%91",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 386233.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.621
+    },
+    {
+      "title": "OpenAI又宣布证明重大数学命题",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=OpenAI%E5%8F%88%E5%AE%A3%E5%B8%83%E8%AF%81%E6%98%8E%E9%87%8D%E5%A4%A7%E6%95%B0%E5%AD%A6%E5%91%BD%E9%A2%98",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 384675.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.62
+    },
+    {
+      "title": "法国多地示威者与警方冲突 662人被捕",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721165440765821450",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 355564.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.596
+    },
+    {
+      "title": "《兰香如故》一晚拿了8个奖",
+      "desc": "第32届金鹅奖颁奖结果公布，古装偶像剧《兰香如故》当晚一举拿下8项大奖，成为全场最大赢家。",
+      "link": "https://www.baidu.com/s?wd=%E3%80%8A%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E3%80%8B%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6666544.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.582
+    },
+    {
+      "title": "周杰伦和机器人比武全是人情世故",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721019030473310770",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 321728.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.567
+    },
+    {
+      "title": "中国不打第一枪也绝不让日本打第二枪",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 309469.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.556
+    },
+    {
+      "title": "重温解放军进驻澳门珍贵瞬间",
+      "desc": "27年前的12月20日，澳门回归祖国怀抱，一起重温解放军进驻澳门的珍贵瞬间！",
+      "link": "https://www.baidu.com/s?wd=%E9%87%8D%E6%B8%A9%E8%A7%A3%E6%94%BE%E5%86%9B%E8%BF%9B%E9%A9%BB%E6%BE%B3%E9%97%A8%E7%8F%8D%E8%B4%B5%E7%9E%AC%E9%97%B4&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6465290.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.543
+    },
+    {
+      "title": "投顾：市场12月底有望开启反弹",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720165490018631689",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 291111.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.54
+    },
+    {
+      "title": "李斌穿妻子旗下服饰出席活动",
+      "desc": "近日，蔚来创始人李斌身穿妻子王奕芝创立的品牌Fabrique服装出席活动，被问是否带货时笑答“能带一下也行啊”，网友赞“爱妻者风生水起”。",
+      "link": "https://www.baidu.com/s?wd=%E6%9D%8E%E6%96%8C%E7%A9%BF%E5%A6%BB%E5%AD%90%E6%97%97%E4%B8%8B%E6%9C%8D%E9%A5%B0%E5%87%BA%E5%B8%AD%E6%B4%BB%E5%8A%A8&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6372936.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.524
+    },
+    {
+      "title": "金价震荡下跌",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 256408.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.506
+    },
+    {
+      "title": "朋友圈只敢晒“二级快乐”",
+      "desc": "不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默。对此，媒体评论指出，分享喜悦是一份体贴，但不应成默认规则。与其劝幸福者退让，不如让攀比心退场，少一些攀比，多一些平常心。",
+      "link": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6186842.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.487
+    },
+    {
+      "title": "黄金会重演失去的三年吗",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91%E4%BC%9A%E9%87%8D%E6%BC%94%E5%A4%B1%E5%8E%BB%E7%9A%84%E4%B8%89%E5%B9%B4%E5%90%97",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 232677.0,
+      "topic": "finance",
+      "topic_label": "财经·市场",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.482
+    },
+    {
+      "title": "10多只老虎组团上冰玩把冰踩塌了",
+      "desc": "近日，洛阳栾川，10多只老虎组团在冰面上玩耍，却不慎将冰面踩塌，画面十分逗趣。",
+      "link": "https://www.baidu.com/s?wd=10%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 6093916.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.469
+    },
+    {
+      "title": "杭州雪落西湖断桥游人如织",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720931161644024370",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 215660.0,
+      "topic": "science",
+      "topic_label": "科学·文化·体育",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.464
+    },
+    {
+      "title": "沈阳保洁大叔入职景区想干到退休",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%85%A5%E8%81%8C%E6%99%AF%E5%8C%BA%E6%83%B3%E5%B9%B2%E5%88%B0%E9%80%80%E4%BC%91",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 206775.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.455
+    },
+    {
+      "title": "胖东来生活广场店推迟闭店",
+      "desc": "12月20日，许昌市胖东来生活广场店发布闭店公告。因科技广场项目增加广场地面工程，开业时间推后，原计划2026年12月底关闭的该店，现延迟至2027年2月22日关闭。",
+      "link": "https://www.baidu.com/s?wd=%E8%83%96%E4%B8%9C%E6%9D%A5%E7%94%9F%E6%B4%BB%E5%B9%BF%E5%9C%BA%E5%BA%97%E6%8E%A8%E8%BF%9F%E9%97%AD%E5%BA%97&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5995478.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.449
+    },
+    {
+      "title": "微信马赛克无法被AI还原",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%BE%AE%E4%BF%A1%E9%A9%AC%E8%B5%9B%E5%85%8B%E6%97%A0%E6%B3%95%E8%A2%ABAI%E8%BF%98%E5%8E%9F",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 201090.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.448
+    },
+    {
+      "title": "15岁男孩确诊肾衰竭 已需肾移植",
+      "desc": "近日，河南郑州‌一‌15岁男孩‌确诊‌肾衰竭‌，已需‌透析‌或‌肾移植‌。医生指其长期‌熬夜‌、‌喝饮料‌及‌重油重盐‌是致病诱因，疾病改变其人生轨迹。",
+      "link": "https://www.baidu.com/s?wd=15%E5%B2%81%E7%94%B7%E5%AD%A9%E7%A1%AE%E8%AF%8A%E8%82%BE%E8%A1%B0%E7%AB%AD+%E5%B7%B2%E9%9C%80%E8%82%BE%E7%A7%BB%E6%A4%8D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5888914.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.427
+    },
+    {
+      "title": "多吃西红柿有助降血压",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720567799701454857",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 176568.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.42
+    },
+    {
+      "title": "中式步操首次亮相澳门庆回归升旗仪式",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720900117054406683",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 5847136.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.418
+    },
+    {
+      "title": "立春除夕春节连一块 专家：不罕见",
+      "desc": "北京时间12月19日，针对近日“2027立春除夕春节连一块了”上热搜一事，专家解释称，此现象由阴阳合历及闰月设置导致，属正常历法现象，不罕见。此前，2027年因无大年三十且立春在腊月二十八，引发网友关于“无春年”不宜结婚的讨论，专家澄清该福祸之说带有附会性，并非自然规律。",
+      "link": "https://www.baidu.com/s?wd=%E7%AB%8B%E6%98%A5%E9%99%A4%E5%A4%95%E6%98%A5%E8%8A%82%E8%BF%9E%E4%B8%80%E5%9D%97+%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%B8%8D%E7%BD%95%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5794239.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.407
+    },
+    {
+      "title": "中国球员包揽苏格兰公开赛冠亚军",
+      "desc": "北京时间12月20日凌晨，2026斯诺克苏格兰公开赛半决赛在爱丁堡结束。周跃龙以6比4战胜庞俊旭，吴宜泽以6比5险胜希金斯，中国选手提前包揽冠亚军。",
+      "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%90%83%E5%91%98%E5%8C%85%E6%8F%BD%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%85%AC%E5%BC%80%E8%B5%9B%E5%86%A0%E4%BA%9A%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5697733.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.387
+    },
+    {
+      "title": "业内：人形机器人最大风险是价格内卷",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721208573203582527",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 144561.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.38
+    },
+    {
+      "title": "联合国大会通过反对美化纳粹主义决议",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720833934708179482",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 130804.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.362
+    },
+    {
+      "title": "日本海自被曝将新设无人机运用部队",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721161063702643251",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 118357.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.344
+    },
+    {
+      "title": "史泰龙称成名后母亲希望他立即死去",
+      "desc": "日前，好莱坞影星史泰龙受访自曝生于纽约，从小受母亲漠视。此前，1976年他凭借《洛奇》成名后，母亲在人前假装与他亲密，甚至希望他赶紧死掉，以便在公众面前扮演“悲痛欲绝的母亲”。2020年，其母以98岁高龄辞世，史泰龙未参加葬礼。",
+      "link": "https://www.baidu.com/s?wd=%E5%8F%B2%E6%B3%B0%E9%BE%99%E7%A7%B0%E6%88%90%E5%90%8D%E5%90%8E%E6%AF%8D%E4%BA%B2%E5%B8%8C%E6%9C%9B%E4%BB%96%E7%AB%8B%E5%8D%B3%E6%AD%BB%E5%8E%BB&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5318985.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.306
+    },
+    {
+      "title": "2026离开我们的文艺名人",
+      "desc": "2026年，多位文艺界人士相继辞世，其中不乏知名影视演员、歌唱家、戏曲艺术家、音乐创作者、纪录片导演与主持人。他们潜心创作，留下大量经典文艺作品，为中国文艺事业作出重要贡献，我们以此缅怀。",
+      "link": "https://www.baidu.com/s?wd=2026%E7%A6%BB%E5%BC%80%E6%88%91%E4%BB%AC%E7%9A%84%E6%96%87%E8%89%BA%E5%90%8D%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5237140.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.288
+    },
+    {
+      "title": "读书不如当主播吗",
+      "desc": "近日，人民日报评“读书不如当主播”在部分青少年中流行。文章指出，这是幸存者偏差带来的误解，截至今年5月底全行业累计开通近2.11亿个主播账号，但头部主播极少数，多数从业者收入有限。文章呼吁青少年安心读书，莫急于求成；平台需承担引导责任，切勿鼓吹网红经济乱了孩子心智。",
+      "link": "https://www.baidu.com/s?wd=%E8%AF%BB%E4%B9%A6%E4%B8%8D%E5%A6%82%E5%BD%93%E4%B8%BB%E6%92%AD%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5139670.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.267
+    },
+    {
+      "title": "这几种慢性炎症要格外警惕",
+      "desc": "慢性炎症不痛不痒如同“沉默的损伤”，虽不直接制造癌细胞，但持续炎症因子会加速基因突变、抑制细胞凋亡，形成促肿瘤微环境，推高致癌风险。专家提醒，应警惕吸烟、肥胖、熬夜等促炎因素，定期复查幽门螺杆菌等感染指标，通过健康生活习惯降低全身炎症负荷。",
+      "link": "https://www.baidu.com/s?wd=%E8%BF%99%E5%87%A0%E7%A7%8D%E6%85%A2%E6%80%A7%E7%82%8E%E7%97%87%E8%A6%81%E6%A0%BC%E5%A4%96%E8%AD%A6%E6%83%95&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5043046.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.246
+    },
+    {
+      "title": "举报却被交警质问 监督怎样才够正义",
+      "desc": "近日，交管部门回应已对当事民警启动内部调查问责，货车违法属实已处罚。此前，一博主举报货车多次闯红灯，交警到场拦截后却质问博主“你以为你这样很正义吗”引发关注。作者批评交警苛责举报人系排斥社会监督，呼吁平等对话、尊重社会监督力量。",
+      "link": "https://www.baidu.com/s?wd=%E4%B8%BE%E6%8A%A5%E5%8D%B4%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE+%E7%9B%91%E7%9D%A3%E6%80%8E%E6%A0%B7%E6%89%8D%E5%A4%9F%E6%AD%A3%E4%B9%89&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4936877.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.222
+    },
+    {
+      "title": "父亲私下写保证书阻止女儿离婚",
+      "desc": "据悉，某地一父亲瞒着遭家暴的女儿向亲家写保证书：女儿若离婚赔10万元，女儿因此被困婚姻3年。法院认定该保证书侵犯婚姻自主权，应属无效。",
+      "link": "https://www.baidu.com/s?wd=%E7%88%B6%E4%BA%B2%E7%A7%81%E4%B8%8B%E5%86%99%E4%BF%9D%E8%AF%81%E4%B9%A6%E9%98%BB%E6%AD%A2%E5%A5%B3%E5%84%BF%E7%A6%BB%E5%A9%9A&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4861102.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.205
+    },
+    {
+      "title": "冬至别只知道吃饺子了",
+      "desc": "近日，专家提醒，冬至将至，除了吃饺子，也可多吃牛羊肉等6种食材以温阳驱寒、补养气血。同时提醒大众食补因人而异，切勿盲目大量进补，保暖、适度活动与休息才是冬季养生根本。",
+      "link": "https://www.baidu.com/s?wd=%E5%86%AC%E8%87%B3%E5%88%AB%E5%8F%AA%E7%9F%A5%E9%81%93%E5%90%83%E9%A5%BA%E5%AD%90%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4739387.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.177
+    },
+    {
+      "title": "如何在美食方面像披萨放菠萝激怒意大利人一样激怒日本和韩国人？",
+      "desc": "（wwwww）",
+      "link": "https://www.zhihu.com/question/554499201",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1240000.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 2,
+      "neg": 1,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.114
+    },
+    {
+      "title": "考研首日父亲目送女儿进考场不肯离去",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E9%A6%96%E6%97%A5%E7%88%B6%E4%BA%B2%E7%9B%AE%E9%80%81%E5%A5%B3%E5%84%BF%E8%BF%9B%E8%80%83%E5%9C%BA%E4%B8%8D%E8%82%AF%E7%A6%BB%E5%8E%BB&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4352374.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.086
+    },
+    {
+      "title": "医生：孩子早餐一定要有碳水",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720828377245974555",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 4331665.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.081
+    },
+    {
+      "title": "美特斯邦威被曝欠薪数月",
+      "desc": "12月18日，美邦服饰股价收跌9.71%首次跌破1元。多名员工爆料遭欠薪数月、补偿金打折，且有供应商公开催讨款项长达一年。此前，美特斯邦威于12月17日发布全员信，承认自身滞后并承诺逐步兑现工资及补偿。目前，因不满补偿方案，部分员工已向相关部门投诉。",
+      "link": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%89%B9%E6%96%AF%E9%82%A6%E5%A8%81%E8%A2%AB%E6%9B%9D%E6%AC%A0%E8%96%AA%E6%95%B0%E6%9C%88&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4254182.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.063
+    },
+    {
+      "title": "如何评价考研英语一",
+      "desc": "12月19日，2027年全国硕士研究生招生考试举行。考研英语结束后，对于“如何评价考研英语一”，不少考生纷纷留言，分享考后感受。",
+      "link": "https://www.baidu.com/s?wd=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4158667.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.039
+    },
+    {
+      "title": "尼泊尔女生用树枝刷牙",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=%E5%B0%BC%E6%B3%8A%E5%B0%94%E5%A5%B3%E7%94%9F%E7%94%A8%E6%A0%91%E6%9E%9D%E5%88%B7%E7%89%99&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4066895.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 5.017
+    },
+    {
+      "title": "歌手伍佳丽最后露面曝光",
+      "desc": "2026年12月19日，《中国好声音》第一季学员伍佳丽在贵州遵义因乳腺癌病逝，年仅40岁，临终前意识模糊仍在哼唱自己的歌。12月12日，伍佳丽最后一次露面与友人聚餐，状态颇佳。",
+      "link": "https://www.baidu.com/s?wd=%E6%AD%8C%E6%89%8B%E4%BC%8D%E4%BD%B3%E4%B8%BD%E6%9C%80%E5%90%8E%E9%9C%B2%E9%9D%A2%E6%9B%9D%E5%85%89&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3992795.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.998
+    },
+    {
+      "title": "女子坐绿皮车劝阻吸烟被列车长驳回",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720816794214236699",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 3919452.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.98
+    },
+    {
+      "title": "这种病冬季高发 比心梗还凶险",
+      "desc": "近日，湖北荆州44岁沈先生晨起排便用力后突发胸背剧痛，确诊为主动脉夹层，历经10多小时手术后在重症监护室恢复。此前他患高血压多年未规律服药，遇近期寒潮低温刺激，排便屏气致血压剧升诱发该病。专家提示该病比心梗更凶险，高血压等4类人群冬季需警惕。",
+      "link": "https://www.baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E7%97%85%E5%86%AC%E5%AD%A3%E9%AB%98%E5%8F%91+%E6%AF%94%E5%BF%83%E6%A2%97%E8%BF%98%E5%87%B6%E9%99%A9&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3878072.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.969
+    },
+    {
+      "title": "男子40年酒瘾致双手颤抖",
+      "desc": "",
+      "link": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%9040%E5%B9%B4%E9%85%92%E7%98%BE%E8%87%B4%E5%8F%8C%E6%89%8B%E9%A2%A4%E6%8A%96&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3812232.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.952
+    },
+    {
+      "title": "《复联5》主要牺牲角色打分",
+      "desc": "近日，漫威新片《复仇者联盟5：毁灭之日》在中国内地正式上映，影片口碑引关注，网友为主要牺牲角色打分。",
+      "link": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B%E4%B8%BB%E8%A6%81%E7%89%BA%E7%89%B2%E8%A7%92%E8%89%B2%E6%89%93%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3409823.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.847
+    },
+    {
+      "title": "“烂智驾不配收费 好智驾不该免费”",
+      "desc": "近期，多家车企调整智驾服务转向收费引发争议，舆论指责车企变相加价。媒体评论，国内消费者习惯免费逻辑，而智驾收费是撬动5亿车主付费意识升级的破局点。若拿烂智驾半成品来收费，将坐实割韭菜印象，破坏全产业健康发展。",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E7%83%82%E6%99%BA%E9%A9%BE%E4%B8%8D%E9%85%8D%E6%94%B6%E8%B4%B9+%E5%A5%BD%E6%99%BA%E9%A9%BE%E4%B8%8D%E8%AF%A5%E5%85%8D%E8%B4%B9%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3319060.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.822
+    },
+    {
+      "title": "“泽连斯基最忌惮的那个人杀回来了”",
+      "desc": "12月18日，乌克兰驻英国大使、前乌军总司令扎卢日内突然递交辞呈。此前，泽连斯基今年2月解除其总司令职务将其外放，夏天试图以职位交易劝退其参选未果。作者分析，在美俄施压大选及欧洲态度微变下，扎卢日内此时辞职被视为杀回，给内忧外患的泽连斯基带来危机，或将被取代。",
+      "link": "https://www.baidu.com/s?wd=%E2%80%9C%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E6%9C%80%E5%BF%8C%E6%83%AE%E7%9A%84%E9%82%A3%E4%B8%AA%E4%BA%BA%E6%9D%80%E5%9B%9E%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3212496.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.792
+    },
+    {
+      "title": "陈法拉现身红馆支持刘德华演唱会",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720987179850056202",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 3208976.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.791
+    },
+    {
+      "title": "傅园慧叶诗文晒10岁和30岁合照",
+      "desc": "12月19日，游泳名将傅园慧、叶诗文晒出两张合影：一张是两人十岁时的合照，一张是三十岁时的近照，配文“一起长大的童年”“一转眼都已经这么大”，网友直呼“神仙友谊”。",
+      "link": "https://www.baidu.com/s?wd=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%B6%E8%AF%97%E6%96%87%E6%99%9210%E5%B2%81%E5%92%8C30%E5%B2%81%E5%90%88%E7%85%A7&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3145026.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.773
+    },
+    {
+      "title": "石宇奇回应逆转击败机器人：压力巨大",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720441375925420042",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1593530.0,
+      "topic": "tech",
+      "topic_label": "科技·AI·数码",
+      "topic_score": 1,
+      "neg": 1,
+      "auth": 1,
+      "cross": 1,
+      "score": 4.762
+    },
+    {
+      "title": "张水华夺得莆田全马女子冠军",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721204690379604506",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 2903602.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.704
+    },
+    {
+      "title": "中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？",
+      "desc": "近日，军队采购网发布对中国移动通信集团设计院有限公司（以下简称“中国移动设计院”）的暂停处理公告。 公告显示，中国移动设计院主要违规行为为“围标串标”，此次处理由网络空间部队采购管理部门作出，暂停处理生效范围为全军。 军队采购网公告截图 根据公告，自12月16日起，中国移动设计院被暂停参加全军物资、工程及服务采购活动的资格。 同时，此次处理还涉及中国移动设计院法定代表人孙卫东和授权代表何鹏。暂停期间，两人控股或管理的其他企业也被暂停参加上述范围内的军队采购活动，何鹏则不得代理其他供应商参加相关采购活动。 不过，公告并未披露此次围标串标涉及的具体采购项目、金额及相关违规细节，也未明确暂停期限。 值得注意的是，这已不是中国移动设计院首次被暂停参加军采。 2025年6月29日，中国移动设计院就曾因其他、无正当理由未按照约定时间履行合同，被暂停参加联勤保障部队范围物资工程服务采购活动。 相比之下，此次暂停处理的生效范围已扩大至全军。 公开资料显示，中国移动设计院是中国移动通信集团旗下直属设计企业，发展历史可以追溯到1952年，历经邮电部北京设计所、邮电部北京设计院、中京邮电通信设计院、 信息产业部北京邮电设计院、京移通信设计院有限公司，2001年正式划归中国移动通信集团公司。 该公司业务涵盖信息通信工程、通信信息网络集成、通信局房建筑及民用建筑工程等领域，可提供规划、可行性研究、勘察设计、咨询、项目总承包及工程监理等服务。 观察者网 （文/万肇生 编辑/吕栋）围标串标，中国移动设计院被暂停参加全军采购",
+      "link": "https://www.zhihu.com/question/2117254698457744552",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 2840000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.685
+    },
+    {
+      "title": "为什么刘德华始终在香港娱乐圈中心",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721137452492000787",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 2377268.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.542
+    },
+    {
+      "title": "多地鼓励一周休2.5天",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720214222348714003",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 2151041.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.467
+    },
+    {
+      "title": "蔚来全新ET5T旅行车新用户在哪",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720170047288839721",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1946342.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.395
+    },
+    {
+      "title": "女子卖金元宝办手续数分钟缩水4000元",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721182967783768614",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1761123.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.327
+    },
+    {
+      "title": "自媒体称胖东来新乡旧址租金降到 400 万仍无人整体承租，还有盘活机会吗？",
+      "desc": "年租金从2400万降到400万还是没人接盘，产权分散、设施老化，主力店一走客流也留不住。想了解这种商业物业后续还有没有盘活可能。",
+      "link": "https://www.zhihu.com/question/2108249003762659355",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1670000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.292
+    },
+    {
+      "title": "如果太阳熄灭 1 秒钟的话，地球上会在8分20秒后黑一秒钟吗？",
+      "desc": "引用大佬的完整描述，即假设整个太阳表面能够在同一时刻完全停止发光，并且在1秒钟之后同时恢复发光",
+      "link": "https://www.zhihu.com/question/2116914100223604266",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1620000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.273
+    },
+    {
+      "title": "江淮汽车发公告称召回尊界对公司当期经营业绩不产生重大影响，客观来看，此事可能会对江淮产生多大的影响？",
+      "desc": "12 月 19 日消息，江淮汽车公告称，12 月 19 日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况的通报》，主要内容是：经调查，尊界 V800 制动踏板总成支架断裂发生于销轴（用于连接踏板臂与支架的轴）孔处，断口形貌符合常温下的瞬时过载断裂特征。支架断裂的主要原因是，尊界 V800 制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支架结构强度设计存在问题。 公告提到，调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界 V800 等车型召回方案，将履行召回法定义务。 针对该调查结果，公司将认真抓好落实，立即启动召回工作。公司就本次事件对相关方造成的影响深表歉意。公司今后将以更严格的要求，持续为用户提供更加安全优质的产品和服务。经公司初步评估，召回车辆对公司当期经营业绩不产生重大影响。 IT之家获悉，公告还称，相关事项对公司部分车型销售产生一定影响，对公司经营业绩的具体影响以公司后续披露的定期报告为准。公司将尽快完成整改，尽量降低相关影响。敬请广大投资者注意投资风险。 江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响 - IT之家 江淮汽车：经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响 - IT之家",
+      "link": "https://www.zhihu.com/question/2117605225066524754",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1610000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.269
+    },
+    {
+      "title": "领导要求43秒无删减剪成30秒",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%A2%86%E5%AF%BC%E8%A6%81%E6%B1%8243%E7%A7%92%E6%97%A0%E5%88%A0%E5%87%8F%E5%89%AA%E6%88%9030%E7%A7%92",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 1521011.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.233
+    },
+    {
+      "title": "广东还要冷多久",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721140242446568970",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1441886.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.201
+    },
+    {
+      "title": "全国高标准农田超10亿亩",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E9%AB%98%E6%A0%87%E5%87%86%E5%86%9C%E7%94%B0%E8%B6%8510%E4%BA%BF%E4%BA%A9",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 1431973.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.197
+    },
+    {
+      "title": "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
+      "desc": "根据消息，比亚迪公司在英国对捷豹路虎提起诉讼，用法律武器维护自身的合法权益。 这件事的起因是路虎在荷兰起诉比亚迪，说方程豹钛7车型抄袭路虎，然后比亚迪在当地的办公室被突击搜查。 针对法院裁定对钛7的临时禁令，比亚迪已经明确表态，称坚决否认相关指控，并将提起上诉维护自身权益。 比亚迪官宣起诉路虎后，比亚迪英国方面称：“方程豹钛7是比亚迪自主独立设计的成果，坚决否认任何有关其侵犯捷豹路虎知识产权的说法。”https://baijiahao.baidu.com/s?id=1884829290963844583&wfr=spider&for=pc",
+      "link": "https://www.zhihu.com/question/2116843018527438646",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1380000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.175
+    },
+    {
+      "title": "星光大赏节目单",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E8%8A%82%E7%9B%AE%E5%8D%95",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 1343229.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.159
+    },
+    {
+      "title": "冬吃萝卜好处多 几类人要谨慎食用",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721152201997189129",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1304672.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.142
+    },
+    {
+      "title": "国内电影圈是不是已经迎来它的“雅达利大崩溃”了？",
+      "desc": "",
+      "link": "https://www.zhihu.com/question/2105570906672308470",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1280000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.131
+    },
+    {
+      "title": "俄方回应英首相拒邀普京参加明年G20",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720127052137103401",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 392959.0,
+      "topic": "world",
+      "topic_label": "国际·时政",
+      "topic_score": 1,
+      "neg": 1,
+      "auth": 1,
+      "cross": 1,
+      "score": 4.127
+    },
+    {
+      "title": "为什么王力宏这种六边形战士都会在婚恋上翻车？",
+      "desc": "这种六边形战士不应该可遇不可求，应该被更好的珍惜握住才对吧，为啥也会在男女关系婚恋上吃瘪？",
+      "link": "https://www.zhihu.com/question/2116642261735949983",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1210000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.1
+    },
+    {
+      "title": "为什么“穷”字是穴宝盖加个力，而“富”字下面有一个口加一个田？",
+      "desc": "",
+      "link": "https://www.zhihu.com/question/1906253829713953200",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1190000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.091
+    },
+    {
+      "title": "广马选手谈6℃低温参赛",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721167048819049011",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1180516.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.087
+    },
+    {
+      "title": "女歌手伍佳丽病逝年仅40岁",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721025755970293311",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 1068175.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.034
+    },
+    {
+      "title": "《复仇者联盟5》都有哪些彩蛋？",
+      "desc": "[图片]",
+      "link": "https://www.zhihu.com/question/2116811669242377814",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 1000000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 4.0
+    },
+    {
+      "title": "青稚白小纯运动会请假",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BF%90%E5%8A%A8%E4%BC%9A%E8%AF%B7%E5%81%87",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 899323.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.948
+    },
+    {
+      "title": "博主称向甘肃灾区捐款 100 万元，实际仅捐 0.1 元，已被行政拘留，他还将承担哪些法律责任？",
+      "desc": "西安警方通报“网民发布向甘肃灾区捐款100万元截图，实际仅捐0.1元”：宋某某已被依法予以行政拘留",
+      "link": "https://www.zhihu.com/question/2117004512871446450",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 880000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.938
+    },
+    {
+      "title": "如何评价《现在就出发4》最后一期金晨回归？",
+      "desc": "如题",
+      "link": "https://www.zhihu.com/question/2116604214394753666",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 850000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.922
+    },
+    {
+      "title": "甲亢哥卖鞋翻车了吗",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721208448393678379",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 791323.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.89
+    },
+    {
+      "title": "“004型航母”会成为全球史上最大战舰吗？",
+      "desc": "大陆所有武器技术超越美国，就这一两年的事？ 台军前舰长黄征辉曾断言，大陆第四艘航母“004型航母”将成为全球史上最大战舰，超过美军福特号航母的10万吨，且大概率将采用核动力系统。 美军可能只剩2款武器有优势，分别是核动力潜艇与战略轰炸机，但如果解放军新型096型核潜艇与轰-20战略轰炸机都问世，就代表大陆所有武器技术都已超越美国。",
+      "link": "https://www.zhihu.com/question/2007777533496677142",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 780000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.883
+    },
+    {
+      "title": "漫威的成功之道是什么？为什么漫威能搭建起庞大成熟的电影宇宙，而 DC 始终没能做到？",
+      "desc": "MCU 开创了好莱坞共享电影宇宙的范式，依靠长线规划实现了跨影片、跨剧集的角色联动，收获了巨大的商业影响力。同样手握一众超英经典 IP，DC 多次尝试打造自己的电影宇宙，却始终没能形成稳定连贯的体系。二者的差距，根源是 IP 运营思路、开发节奏，还是创作与决策层面的差异？",
+      "link": "https://www.zhihu.com/question/2111185022249951249",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 730000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.854
+    },
+    {
+      "title": "张亚中：台海唯一现状就是一个中国",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7715607766748529190",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 716019.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.846
+    },
+    {
+      "title": "保洁大叔回应“瑞幸1500元”风波",
+      "desc": "12月18日，辽宁沈阳“保洁大叔”陈景福接受专访，回应“1500元”风波。陈景福称当时人太多问蒙了，因讲错话给品牌造成麻烦而心怀愧疚。经历了这些，陈景福觉得自己好像“稳重一点了”，正在学着应对镜头。陈景福还透露自己和瑞幸的合作还没结束。",
+      "link": "https://www.baidu.com/s?wd=%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%9B%9E%E5%BA%94%E2%80%9C%E7%91%9E%E5%B9%B81500%E5%85%83%E2%80%9D%E9%A3%8E%E6%B3%A2&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 5502329.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 1,
+      "auth": 1,
+      "cross": 1,
+      "score": 3.846
+    },
+    {
+      "title": "为什么感觉现在大家都喜欢黛玉胜过宝钗呢？",
+      "desc": "钗黛二人我都很喜欢，感觉宝钗情商高很好相处，黛玉则真性情，比较真实，。但最近看一些评论，感觉大家都不太喜欢宝钗。",
+      "link": "https://www.zhihu.com/question/9117618133",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 700000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.837
+    },
+    {
+      "title": "律师解读AG领域直播念不雅ID",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%BE%8B%E5%B8%88%E8%A7%A3%E8%AF%BBAG%E9%A2%86%E5%9F%9F%E7%9B%B4%E6%92%AD%E5%BF%B5%E4%B8%8D%E9%9B%85ID",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 696014.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.834
+    },
+    {
+      "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
+      "desc": "",
+      "link": "https://www.zhihu.com/question/2113663642373837377",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 670000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.819
+    },
+    {
+      "title": "数二你自由了",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%95%B0%E4%BA%8C%E4%BD%A0%E8%87%AA%E7%94%B1%E4%BA%86",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 654174.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.809
+    },
+    {
+      "title": "给古代军队每人每天一瓶550 毫升的矿泉水、一罐红牛、一桶泡面，三选一哪项能对军队的加成更大？",
+      "desc": "为传送性质，在原有基础上增加，不需要随身携带，全军选项统一 矿泉水瓶，红牛罐，泡面桶可以作为副产品可保留重复使用 泡面就是最常规的红烧牛肉面级的泡面",
+      "link": "https://www.zhihu.com/question/2095250067158463978",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 650000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.806
+    },
+    {
+      "title": "梁朝伟刘嘉玲都去看刘德华演唱会",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720995957534343690",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 647881.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.805
+    },
+    {
+      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+      "desc": "[视频]",
+      "link": "https://www.zhihu.com/question/2116295283046999441",
+      "platform_names": [
+        "知乎"
+      ],
+      "maxhot": 640000.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.8
+    },
+    {
+      "title": "网红白虎宫百万被救后现状曝光",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%BD%91%E7%BA%A2%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E8%A2%AB%E6%95%91%E5%90%8E%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 595833.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.772
+    },
+    {
+      "title": "中央考核巡查组暗访江苏",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721076502054158886",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 586227.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.766
+    },
+    {
+      "title": "弗拉格爆砍48分 独行侠大胜公牛",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721229907837062675",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 479962.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.693
+    },
+    {
+      "title": "90后夫妻3年花61万读书 丈夫回应",
+      "desc": "目前，广州“90后”夫妻谭唯聪与田庄在中山大学同校读研，三年学费合计61.2万元。此前，妻子因连续生育两个孩子失去自我，夫妻交流减少。2024年两人决定一起备考。如今丈夫回应称，读研不仅开阔眼界，更让夫妻感情变好、婚姻更稳固，妻子也借此找回了人生信心。",
+      "link": "https://www.baidu.com/s?wd=90%E5%90%8E%E5%A4%AB%E5%A6%BB3%E5%B9%B4%E8%8A%B161%E4%B8%87%E8%AF%BB%E4%B9%A6+%E4%B8%88%E5%A4%AB%E5%9B%9E%E5%BA%94&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4669252.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 1,
+      "auth": 1,
+      "cross": 1,
+      "score": 3.661
+    },
+    {
+      "title": "刘思维发文",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%88%98%E6%80%9D%E7%BB%B4%E5%8F%91%E6%96%87",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 390611.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.625
+    },
+    {
+      "title": "曝许飞被加拿大开发商告了",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%9B%9D%E8%AE%B8%E9%A3%9E%E8%A2%AB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%BC%80%E5%8F%91%E5%95%86%E5%91%8A%E4%BA%86",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 390108.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.625
+    },
+    {
+      "title": "刘德华14岁女儿气质酷似妈妈朱丽蒨",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E6%B0%94%E8%B4%A8%E9%85%B7%E4%BC%BC%E5%A6%88%E5%A6%88%E6%9C%B1%E4%B8%BD%E8%92%A8",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 389179.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.624
+    },
+    {
+      "title": "宫百万主人连夜回国",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%AE%AB%E7%99%BE%E4%B8%87%E4%B8%BB%E4%BA%BA%E8%BF%9E%E5%A4%9C%E5%9B%9E%E5%9B%BD",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 388426.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.623
+    },
+    {
+      "title": "考研333",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94333",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 387873.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.623
+    },
+    {
+      "title": "白小纯 芭莎男士",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E8%8A%AD%E8%8E%8E%E7%94%B7%E5%A3%AB",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 387350.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.622
+    },
+    {
+      "title": "领域 青稚",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%A2%86%E5%9F%9F%20%E9%9D%92%E7%A8%9A",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 386544.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.622
+    },
+    {
+      "title": "撕哈搭子申请出战",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%92%95%E5%93%88%E6%90%AD%E5%AD%90%E7%94%B3%E8%AF%B7%E5%87%BA%E6%88%98",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 385607.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.621
+    },
+    {
+      "title": "王楚钦真正的世界不在俯瞰里",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E7%9C%9F%E6%AD%A3%E7%9A%84%E4%B8%96%E7%95%8C%E4%B8%8D%E5%9C%A8%E4%BF%AF%E7%9E%B0%E9%87%8C",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 384199.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.62
+    },
+    {
+      "title": "星光大赏出发图",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%87%BA%E5%8F%91%E5%9B%BE",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 383251.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.619
+    },
+    {
+      "title": "吃400海底捞妈妈让交500房租",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%90%83400%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%A6%88%E5%A6%88%E8%AE%A9%E4%BA%A4500%E6%88%BF%E7%A7%9F",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 382277.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.618
+    },
+    {
+      "title": "刘向蕙的同学都不相信她爸爸是刘德华",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%88%98%E5%90%91%E8%95%99%E7%9A%84%E5%90%8C%E5%AD%A6%E9%83%BD%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A5%B9%E7%88%B8%E7%88%B8%E6%98%AF%E5%88%98%E5%BE%B7%E5%8D%8E",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 382178.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.618
+    },
+    {
+      "title": "年轻人的冰箱是没有塑料袋的",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E5%86%B0%E7%AE%B1%E6%98%AF%E6%B2%A1%E6%9C%89%E5%A1%91%E6%96%99%E8%A2%8B%E7%9A%84",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 369403.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.608
+    },
+    {
+      "title": "鞠婧祎血族贵女",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%9E%A0%E5%A9%A7%E7%A5%8E%E8%A1%80%E6%97%8F%E8%B4%B5%E5%A5%B3",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 306173.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.553
+    },
+    {
+      "title": "法硕",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E6%B3%95%E7%A1%95",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 288676.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.537
+    },
+    {
+      "title": "唐艺昕瘦成这样了礼服还勒",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 283621.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.533
+    },
+    {
+      "title": "钟丽缇冻得全程捂着肚子",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%92%9F%E4%B8%BD%E7%BC%87%E5%86%BB%E5%BE%97%E5%85%A8%E7%A8%8B%E6%8D%82%E7%9D%80%E8%82%9A%E5%AD%90",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 266308.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.516
+    },
+    {
+      "title": "奥司他韦或增危重流感患者死亡风险",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%A5%A5%E5%8F%B8%E4%BB%96%E9%9F%A6%E6%88%96%E5%A2%9E%E5%8D%B1%E9%87%8D%E6%B5%81%E6%84%9F%E6%82%A3%E8%80%85%E6%AD%BB%E4%BA%A1%E9%A3%8E%E9%99%A9",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 260137.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.51
+    },
+    {
+      "title": "斯诺克苏格兰公开赛中国选手会师决赛",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721155388053602867",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 238342.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.488
+    },
+    {
+      "title": "金鹅年度分账剧荣誉",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%87%91%E9%B9%85%E5%B9%B4%E5%BA%A6%E5%88%86%E8%B4%A6%E5%89%A7%E8%8D%A3%E8%AA%89",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 232922.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.483
+    },
+    {
+      "title": "孙千腾讯星光大赏出图",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%8D%83%E8%85%BE%E8%AE%AF%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E5%87%BA%E5%9B%BE",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 232738.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.482
+    },
+    {
+      "title": "领域",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E9%A2%86%E5%9F%9F",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 232644.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.482
+    },
+    {
+      "title": "家庭教师",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%AE%B6%E5%BA%AD%E6%95%99%E5%B8%88",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 229057.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.479
+    },
+    {
+      "title": "费曼看复联五气得睡不着",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E8%B4%B9%E6%9B%BC%E7%9C%8B%E5%A4%8D%E8%81%94%E4%BA%94%E6%B0%94%E5%BE%97%E7%9D%A1%E4%B8%8D%E7%9D%80",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 225510.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.475
+    },
+    {
+      "title": "男友和异性抖音养火花该分吗",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%8F%8B%E5%92%8C%E5%BC%82%E6%80%A7%E6%8A%96%E9%9F%B3%E5%85%BB%E7%81%AB%E8%8A%B1%E8%AF%A5%E5%88%86%E5%90%97",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 215895.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.465
+    },
+    {
+      "title": "美瞳怎么突然这么便宜了",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E7%9E%B3%E6%80%8E%E4%B9%88%E7%AA%81%E7%84%B6%E8%BF%99%E4%B9%88%E4%BE%BF%E5%AE%9C%E4%BA%86",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 214745.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.463
+    },
+    {
+      "title": "张凌赫星光大赏素颜彩排",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E7%B4%A0%E9%A2%9C%E5%BD%A9%E6%8E%92",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 203105.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.451
+    },
+    {
+      "title": "《在你身旁》MV全网首发",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720984896718668326",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 195138.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.442
+    },
+    {
+      "title": "胡军回应“2G网冲浪”",
+      "desc": "近日，胡军回应“2G网冲浪”称号，笑称家里网速其实还行，只是网上热梗记不住多少。被问及新学的热梗时，他脱口而出“手搓”，并觉得该词特别形象。",
+      "link": "https://www.baidu.com/s?wd=%E8%83%A1%E5%86%9B%E5%9B%9E%E5%BA%94%E2%80%9C2G%E7%BD%91%E5%86%B2%E6%B5%AA%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 3620486.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 1,
+      "auth": 1,
+      "cross": 1,
+      "score": 3.403
+    },
+    {
+      "title": "中国稀土优势有多大",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7721185690267946537",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 159765.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.4
+    },
+    {
+      "title": "男子将烟气吹进瓶中11天瓶内挂满油垢",
+      "desc": "",
+      "link": "https://www.toutiao.com/trending/7720595125084144179",
+      "platform_names": [
+        "今日头条"
+      ],
+      "maxhot": 107094.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 0,
+      "auth": 0,
+      "cross": 1,
+      "score": 3.327
+    },
+    {
+      "title": "天越冷越好吃 这些南方水果正应季",
+      "desc": "天越冷越好吃！眼下砂糖橘、赣南脐橙、四川耙耙柑等10种南方水果正应季。昼夜温差拉大，果子积攒糖分、锁住汁水，冷天吃清甜润口不燥不腻，错过再等一年。",
+      "link": "https://www.baidu.com/s?wd=%E5%A4%A9%E8%B6%8A%E5%86%B7%E8%B6%8A%E5%A5%BD%E5%90%83+%E8%BF%99%E4%BA%9B%E5%8D%97%E6%96%B9%E6%B0%B4%E6%9E%9C%E6%AD%A3%E5%BA%94%E5%AD%A3&sa=fyb_news&rsv_dl=fyb_news",
+      "platform_names": [
+        "百度"
+      ],
+      "maxhot": 4571019.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 1,
+      "auth": 0,
+      "cross": 1,
+      "score": 2.138
+    },
+    {
+      "title": "唐艺昕问题真不在体重在衣服",
+      "desc": "",
+      "link": "https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E9%97%AE%E9%A2%98%E7%9C%9F%E4%B8%8D%E5%9C%A8%E4%BD%93%E9%87%8D%E5%9C%A8%E8%A1%A3%E6%9C%8D",
+      "platform_names": [
+        "微博"
+      ],
+      "maxhot": 204530.0,
+      "topic": "society",
+      "topic_label": "社会·民生",
+      "topic_score": 0,
+      "neg": 1,
+      "auth": 0,
+      "cross": 1,
+      "score": 0.452
+    }
+  ],
+  "lead": {
+    "title": "一组数据感受中国经济稳健前行的底气",
+    "leadParagraph": "来源：百度 / 今日头条｜综合热度 1177.5万",
+    "originalTitle": "",
+    "links": {
+      "aihot": "https://www.toutiao.com/article/7721124493091013174",
+      "original": "https://www.toutiao.com/article/7721124493091013174"
+    }
+  },
+  "sections": [
+    {
+      "key": "tech",
+      "label": "科技·AI·数码",
+      "items": [
+        {
+          "title": "如何看待网传DeepSeek推出申请制闭源网络安全模型deepseek-flash-security？",
+          "summary": "此模型加密思维链、闭源且需要申请才能使用，使用者需1000万注册资本企业与10万元保证金。 · 来源：知乎｜综合热度 160.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h6898581608",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117443676691550726",
+            "original": "https://www.zhihu.com/question/2117443676691550726"
+          }
+        },
+        {
+          "title": "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？",
+          "summary": "北京时间 2026 年 12 月 20 日（仓库标注日期 12 月 19 日），OpenAI 官方数学仓库（https://github.com/openai/math/blob/ · 来源：知乎｜综合热度 1719.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h2676692568",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117915342391473253",
+            "original": "https://www.zhihu.com/question/2117915342391473253"
+          }
+        },
+        {
+          "title": "世界冠军走进东南大学对战AI机器人",
+          "summary": "来源：今日头条｜综合热度 26.3万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h1408783197",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720986306717680179",
+            "original": "https://www.toutiao.com/trending/7720986306717680179"
+          }
+        },
+        {
+          "title": "OpenAI称又攻克一道千禧年大奖难题",
+          "summary": "来源：百度｜综合热度 349.2万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h9570628361",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=OpenAI%E7%A7%B0%E5%8F%88%E6%94%BB%E5%85%8B%E4%B8%80%E9%81%93%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%A4%A7%E5%A5%96%E9%9A%BE%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=OpenAI%E7%A7%B0%E5%8F%88%E6%94%BB%E5%85%8B%E4%B8%80%E9%81%93%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%A4%A7%E5%A5%96%E9%9A%BE%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？",
+          "summary": "三局比分4-21 21-13 23-21 不吃转身、不吃追身、抽挡飞快、边线判断精准，重杀才被破防… 羽毛球机器人的水平如何？目前最大的缺陷在哪里？是否还有必要做人形？应用前景如何 · 来源：知乎｜综合热度 184.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h5969344032",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117679550024962244",
+            "original": "https://www.zhihu.com/question/2117679550024962244"
+          }
+        },
+        {
+          "title": "OpenAI又宣布证明重大数学命题",
+          "summary": "来源：微博｜综合热度 38.5万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h9257630657",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=OpenAI%E5%8F%88%E5%AE%A3%E5%B8%83%E8%AF%81%E6%98%8E%E9%87%8D%E5%A4%A7%E6%95%B0%E5%AD%A6%E5%91%BD%E9%A2%98",
+            "original": "https://s.weibo.com/weibo?q=OpenAI%E5%8F%88%E5%AE%A3%E5%B8%83%E8%AF%81%E6%98%8E%E9%87%8D%E5%A4%A7%E6%95%B0%E5%AD%A6%E5%91%BD%E9%A2%98"
+          }
+        },
+        {
+          "title": "周杰伦和机器人比武全是人情世故",
+          "summary": "来源：今日头条｜综合热度 32.2万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h50291518",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7721019030473310770",
+            "original": "https://www.toutiao.com/trending/7721019030473310770"
+          }
+        },
+        {
+          "title": "微信马赛克无法被AI还原",
+          "summary": "来源：微博｜综合热度 20.1万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h3263111439",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E5%BE%AE%E4%BF%A1%E9%A9%AC%E8%B5%9B%E5%85%8B%E6%97%A0%E6%B3%95%E8%A2%ABAI%E8%BF%98%E5%8E%9F",
+            "original": "https://s.weibo.com/weibo?q=%E5%BE%AE%E4%BF%A1%E9%A9%AC%E8%B5%9B%E5%85%8B%E6%97%A0%E6%B3%95%E8%A2%ABAI%E8%BF%98%E5%8E%9F"
+          }
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "label": "财经·市场",
+      "items": [
+        {
+          "title": "一组数据感受中国经济稳健前行的底气",
+          "summary": "本周，多领域发布最新数据，快递业务规模持续走高、能源保供底气足，“增长”“新高”成关键词。一组数据，感受中国经济稳健前行的底气与信心。 · 来源：百度 / 今日头条｜综合热度 1177.5万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 今日头条"
+          },
+          "id": "h8143819319",
+          "links": {
+            "aihot": "https://www.toutiao.com/article/7721124493091013174",
+            "original": "https://www.toutiao.com/article/7721124493091013174"
+          }
+        },
+        {
+          "title": "7000亿ETF托底 A股为啥还不涨",
+          "summary": "来源：今日头条｜综合热度 87.5万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h3973537266",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7721200761207524918",
+            "original": "https://www.toutiao.com/trending/7721200761207524918"
+          }
+        },
+        {
+          "title": "白岩松谈疑似病猪肉流向市场",
+          "summary": "近日，有媒体曝光黑龙江哈尔滨一些猪贩子低价收购濒死病猪，打上“假耳标”，流入当地生猪定点屠宰企业加工后，销往多地。央视主持人白岩松对此点评：对相关人的严肃惩处是必然的，但在此之前， · 来源：百度｜综合热度 704.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h3950039311",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E7%96%91%E4%BC%BC%E7%97%85%E7%8C%AA%E8%82%89%E6%B5%81%E5%90%91%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E7%96%91%E4%BC%BC%E7%97%85%E7%8C%AA%E8%82%89%E6%B5%81%E5%90%91%E5%B8%82%E5%9C%BA&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "檀健次演唱会下沉市场口碑",
+          "summary": "来源：微博｜综合热度 38.6万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h2448229347",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E6%BC%94%E5%94%B1%E4%BC%9A%E4%B8%8B%E6%B2%89%E5%B8%82%E5%9C%BA%E5%8F%A3%E7%A2%91",
+            "original": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E6%BC%94%E5%94%B1%E4%BC%9A%E4%B8%8B%E6%B2%89%E5%B8%82%E5%9C%BA%E5%8F%A3%E7%A2%91"
+          }
+        },
+        {
+          "title": "投顾：市场12月底有望开启反弹",
+          "summary": "来源：今日头条｜综合热度 29.1万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h238998899",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720165490018631689",
+            "original": "https://www.toutiao.com/trending/7720165490018631689"
+          }
+        },
+        {
+          "title": "金价震荡下跌",
+          "summary": "来源：微博｜综合热度 25.6万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h105823120",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C",
+            "original": "https://s.weibo.com/weibo?q=%E9%87%91%E4%BB%B7%E9%9C%87%E8%8D%A1%E4%B8%8B%E8%B7%8C"
+          }
+        },
+        {
+          "title": "黄金会重演失去的三年吗",
+          "summary": "来源：微博｜综合热度 23.3万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h5584021177",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91%E4%BC%9A%E9%87%8D%E6%BC%94%E5%A4%B1%E5%8E%BB%E7%9A%84%E4%B8%89%E5%B9%B4%E5%90%97",
+            "original": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91%E4%BC%9A%E9%87%8D%E6%BC%94%E5%A4%B1%E5%8E%BB%E7%9A%84%E4%B8%89%E5%B9%B4%E5%90%97"
+          }
+        }
+      ]
+    },
+    {
+      "key": "society",
+      "label": "社会·民生",
+      "items": [
+        {
+          "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+          "summary": "来源：今日头条 / 微博｜综合热度 1065.4万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条 / 微博"
+          },
+          "id": "h3502181974",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7721143847644267058",
+            "original": "https://www.toutiao.com/trending/7721143847644267058"
+          }
+        },
+        {
+          "title": "广东室友第一次见到大雪不愿进屋",
+          "summary": "广东室友‌初见‌大雪‌时极度兴奋，‌站在门口不愿进屋‌并用手扫雪，虽‌冻得想哭‌仍乐在其中，其真实反应引发网友对南北方差异的共鸣。 · 来源：百度 / 今日头条｜综合热度 781.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 今日头条"
+          },
+          "id": "h9804900408",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "“长葛市要划给郑州”系谣言",
+          "summary": "近日，有网民举报某平台账号发布信息称“临颍县五年内划为许昌市颍川新区”“长葛市规划为郑州市航空港区”，经核实，相关内容均为谣言，属于旧闻炒作、博取流量的不实信息 。 · 来源：百度 / 今日头条｜综合热度 685.2万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 今日头条"
+          },
+          "id": "h5474327770",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E2%80%9C%E9%95%BF%E8%91%9B%E5%B8%82%E8%A6%81%E5%88%92%E7%BB%99%E9%83%91%E5%B7%9E%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E2%80%9C%E9%95%BF%E8%91%9B%E5%B8%82%E8%A6%81%E5%88%92%E7%BB%99%E9%83%91%E5%B7%9E%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "刘德华14岁女儿现身演唱会",
+          "summary": "近日，刘德华举办演唱会，妻子朱丽蒨与14岁女儿刘向蕙现身台下聆听。现场刘德华不仅分享隐婚经过，还播放女儿语音调侃。台下的刘向蕙一头长卷发，气质优雅少女感满满，长相酷似母亲。 · 来源：百度 / 今日头条｜综合热度 675.6万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 今日头条"
+          },
+          "id": "h6930900412",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E7%8E%B0%E8%BA%AB%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E5%88%98%E5%BE%B7%E5%8D%8E14%E5%B2%81%E5%A5%B3%E5%84%BF%E7%8E%B0%E8%BA%AB%E6%BC%94%E5%94%B1%E4%BC%9A&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "胖东来许昌生活广场店延迟关闭",
+          "summary": "来源：今日头条 / 微博｜综合热度 646.2万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条 / 微博"
+          },
+          "id": "h9770419688",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7721188693839102474",
+            "original": "https://www.toutiao.com/trending/7721188693839102474"
+          }
+        },
+        {
+          "title": "蔚来车主家宴现过期一年饮料",
+          "summary": "近日，2026蔚来全球车友家宴被曝桌上惊现过期一年的承德露露饮料，李斌等高管均到场。对此，蔚来武汉用户体验官夏敏发布通知致歉，提醒车主先不要饮用，若已饮用且不适将安排就医。 · 来源：百度 / 今日头条｜综合热度 628.1万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 今日头条"
+          },
+          "id": "h6632714270",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E8%94%9A%E6%9D%A5%E8%BD%A6%E4%B8%BB%E5%AE%B6%E5%AE%B4%E7%8E%B0%E8%BF%87%E6%9C%9F%E4%B8%80%E5%B9%B4%E9%A5%AE%E6%96%99&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E8%94%9A%E6%9D%A5%E8%BD%A6%E4%B8%BB%E5%AE%B6%E5%AE%B4%E7%8E%B0%E8%BF%87%E6%9C%9F%E4%B8%80%E5%B9%B4%E9%A5%AE%E6%96%99&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "河南爱发钱老板称退休后把企业分员工",
+          "summary": "来源：今日头条｜综合热度 789.3万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h1219376010",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7721187332020437513",
+            "original": "https://www.toutiao.com/trending/7721187332020437513"
+          }
+        },
+        {
+          "title": "52岁钟汉良现身广州马拉松",
+          "summary": "12月20日，2026广州马拉松鸣枪。52岁的中国香港演员钟汉良以 “逐马计划星推官” 身份，与妹妹钟秀萍一同参赛，这是他继上海、悉尼马拉松之后的第三场全马。 · 来源：百度｜综合热度 723.3万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h9375052114",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=52%E5%B2%81%E9%92%9F%E6%B1%89%E8%89%AF%E7%8E%B0%E8%BA%AB%E5%B9%BF%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=52%E5%B2%81%E9%92%9F%E6%B1%89%E8%89%AF%E7%8E%B0%E8%BA%AB%E5%B9%BF%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "明年将适当提高城乡居民基础养老金",
+          "summary": "12月20日，第18届中国经济年会在北京举办。中央财办副主任韩文秀表示，2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。 · 来源：百度｜综合热度 560.7万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h5371958373",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%9F%8E%E4%B9%A1%E5%B1%85%E6%B0%91%E5%9F%BA%E7%A1%80%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B4%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%9F%8E%E4%B9%A1%E5%B1%85%E6%B0%91%E5%9F%BA%E7%A1%80%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "label": "国际·时政",
+      "items": [
+        {
+          "title": "台舆论称特朗普提中国台湾并非口误",
+          "summary": "来源：今日头条｜综合热度 964.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h6149997009",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720812050401771563",
+            "original": "https://www.toutiao.com/trending/7720812050401771563"
+          }
+        },
+        {
+          "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+          "summary": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在 · 来源：知乎｜综合热度 1687.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h2761359247",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117742550350160135",
+            "original": "https://www.zhihu.com/question/2117742550350160135"
+          }
+        },
+        {
+          "title": "特朗普明确表示台湾是中国的一部分",
+          "summary": "当地时间12月18日，特朗普在谈及半导体出口管制时明确表示，芯片在台湾生产就是在中国生产，强调台湾是中国的一部分。学者指出，此表态是对美国对华政治承诺的回归，将成为认定美国对台政策 · 来源：百度｜综合热度 752.2万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h7016185605",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E7%A1%AE%E8%A1%A8%E7%A4%BA%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E7%A1%AE%E8%A1%A8%E7%A4%BA%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+          "summary": "参考消息援引新加坡《联合早报》网站12月19日援引日本共同社报道，日本关西经济界代表团明起访问北京。 据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣 · 来源：知乎｜综合热度 95.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h741094933",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117654940298638639",
+            "original": "https://www.zhihu.com/question/2117654940298638639"
+          }
+        },
+        {
+          "title": "高市早苗满面笑容持特朗普签名照",
+          "summary": "来源：今日头条｜综合热度 53.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h7703695849",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720852926318772274",
+            "original": "https://www.toutiao.com/trending/7720852926318772274"
+          }
+        },
+        {
+          "title": "“特朗普并非是口误”",
+          "summary": "当地时间12月18日，美国总统特朗普谈及芯片时多次强调，“准确地说，芯片是在中国台湾生产的”。台湾时事评论员认为特朗普并非口误，而是已接受大陆对台立场。 · 来源：百度｜综合热度 656.8万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度"
+          },
+          "id": "h5645539301",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "特朗普称中国台湾让台当局气急败坏",
+          "summary": "来源：微博｜综合热度 29.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h6392108630",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F",
+            "original": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F"
+          }
+        },
+        {
+          "title": "特朗普直接表态台湾属于中国",
+          "summary": "来源：微博｜综合热度 23.8万",
+          "originalTitle": "",
+          "source": {
+            "name": "微博"
+          },
+          "id": "h4596865524",
+          "links": {
+            "aihot": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B4%E6%8E%A5%E8%A1%A8%E6%80%81%E5%8F%B0%E6%B9%BE%E5%B1%9E%E4%BA%8E%E4%B8%AD%E5%9B%BD",
+            "original": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9B%B4%E6%8E%A5%E8%A1%A8%E6%80%81%E5%8F%B0%E6%B9%BE%E5%B1%9E%E4%BA%8E%E4%B8%AD%E5%9B%BD"
+          }
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "label": "科学·文化·体育",
+      "items": [
+        {
+          "title": "考研数学",
+          "summary": "12月20日上午，2027年全国硕士研究生招生考试数学科目开考。考研吧考后热帖发起“难度咋样”投票，考生意见不一：有人喊“难”，有人选“不难”，数学难度引发热议。 · 来源：百度 / 微博｜综合热度 771.3万",
+          "originalTitle": "",
+          "source": {
+            "name": "百度 / 微博"
+          },
+          "id": "h8328214892",
+          "links": {
+            "aihot": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news",
+            "original": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6&sa=fyb_news&rsv_dl=fyb_news"
+          }
+        },
+        {
+          "title": "如何评价北京大学数学教授不得已用 AI 加快论文进度，引用西游记感叹论文「不完美」？",
+          "summary": "大概意思这个猜想，可能是作者最有感情的一个问题，想送别老朋友一样，最后再用纯手工做出来，但是因为被民科用ai抽到了挂在网上（两个月抽了300篇），所以不得已用ai加快了进度，导致本 · 来源：知乎｜综合热度 188.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h4005443794",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2117401245040366412",
+            "original": "https://www.zhihu.com/question/2117401245040366412"
+          }
+        },
+        {
+          "title": "如何看待甘肃省博物馆“马踏飞燕”将被国博借走半年？",
+          "summary": "12月12日上午，甘肃省博物馆发布消息，镇馆之宝铜奔马，即“马踏飞燕”，将赴国家博物馆“出差”。铜奔马此次“出差”预计2027年5月1日回来。 资料显示，铜奔马，又名“马踏飞燕”“ · 来源：知乎｜综合热度 236.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h5117939249",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/2115152161889961040",
+            "original": "https://www.zhihu.com/question/2115152161889961040"
+          }
+        },
+        {
+          "title": "读文献、写论文时，有什么好用的软件或网站推荐？",
+          "summary": "来源：知乎｜综合热度 67.0万",
+          "originalTitle": "",
+          "source": {
+            "name": "知乎"
+          },
+          "id": "h8393058766",
+          "links": {
+            "aihot": "https://www.zhihu.com/question/372824780",
+            "original": "https://www.zhihu.com/question/372824780"
+          }
+        },
+        {
+          "title": "乒乓球全锦赛江苏女一队夺团体冠军",
+          "summary": "来源：今日头条｜综合热度 43.4万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h513975098",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720916473062883890",
+            "original": "https://www.toutiao.com/trending/7720916473062883890"
+          }
+        },
+        {
+          "title": "杭州雪落西湖断桥游人如织",
+          "summary": "来源：今日头条｜综合热度 21.6万",
+          "originalTitle": "",
+          "source": {
+            "name": "今日头条"
+          },
+          "id": "h7796882034",
+          "links": {
+            "aihot": "https://www.toutiao.com/trending/7720931161644024370",
+            "original": "https://www.toutiao.com/trending/7720931161644024370"
+          }
+        }
+      ]
+    }
+  ],
+  "flashes": [],
+  "highlights": [],
+  "attribution": {
+    "name": "60s API · 多平台实时热搜（筛选聚合）"
+  },
+  "links": {
+    "aihot": "https://60s.viki.moe"
+  }
+}
